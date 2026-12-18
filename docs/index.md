@@ -37,11 +37,11 @@ command line; they are the Python package names.
 
 | Module | Package | Purpose |
 |---|---|---|
-| **GROW**: Geometry Relaxation and Optimization Workflows | `mint.grow` | local geometry and cell optimisation |
-| **STEM**: Search for Transition states and Exploration of Minimum-energy paths | `mint.stem` | NEB, TS refinement, verification, relaxed scans |
-| **MOSS**: Molecular Simulation and Sampling | `mint.moss` | molecular dynamics, i-PI client, query-by-committee |
-| **GOAT**: Global Optimization Algorithm | `mint.goat` | conformer and structure search, docking |
-| **THYME**: Thermodynamics and Vibrational Mode Analysis | `mint.thyme` | frequencies, phonons, thermochemistry |
-| **SEED**: Solvation Energy Evaluation and Derivatives | `mint.seed` | implicit solvation |
+| **GROW**: **G**eometry **R**elaxation and **O**ptimization **W**orkflows | `mint.grow` | local geometry and cell optimisation |
+| **STEM**: **S**earch for **T**ransition states and **E**xploration of **M**inimum-energy paths | `mint.stem` | NEB, TS refinement, verification, relaxed scans |
+| **MOSS**: **MO**lecular **S**imulation and **S**ampling | `mint.moss` | molecular dynamics, i-PI client, query-by-committee |
+| **GOAT**: **G**lobal **O**ptimization **A**lgori**T**hm | `mint.goat` | conformer and structure search, docking |
+| **THYME**: **TH**ermod**Y**namic **M**olecular **E**valuation | `mint.thyme` | frequencies, phonons, thermochemistry |
+| **SEED**: **S**olvation **E**nergy **E**valuation and **D**erivatives | `mint.seed` | implicit solvation |
 
 See [Architecture](architecture.md) for how they fit together.
