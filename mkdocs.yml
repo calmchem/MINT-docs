@@ -1,0 +1,89 @@
+site_name: MINT
+site_description: MLP Integration Toolkit. Geometry optimisation, transition states, dynamics, conformer search and vibrational analysis with machine-learned potentials.
+site_url: https://calmchem.github.io/MINT-docs/
+repo_url: https://github.com/calmchem/MINT-docs
+repo_name: calmchem/MINT-docs
+edit_uri: edit/master/docs/
+
+theme:
+  name: material
+  icon:
+    logo: material/leaf
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - toc.follow
+    - content.code.copy
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - Installation: getting-started/installation.md
+      - First calculations: getting-started/quickstart.md
+  - User guide:
+      - Choosing a calculator: guide/calculators.md
+      - YAML input files: guide/input-files.md
+      - Geometry optimisation: guide/optimization.md
+      - Crystals: guide/crystals.md
+      - Transition states and paths: guide/transition-states.md
+      - Frequencies and phonons: guide/frequencies.md
+      - Implicit solvation: guide/solvation.md
+      - Conformer search and docking: guide/conformers.md
+      - GOAT performance: guide/goat-performance.md
+      - Molecular dynamics: guide/md.md
+      - Advanced MD: guide/md-advanced.md
+  - Reference:
+      - Command reference: reference/cli.md
+      - Python API: reference/python-api.md
+      - Relaxed-environment Hessian: reference/relaxed-hessian.md
+      - Numerical conventions: reference/conventions.md
+  - Development:
+      - Architecture: architecture.md
+      - Testing: development/testing.md
+      - Building these docs: development/docs.md
+
+# Internal or build-only files kept in docs/ but not published.
+exclude_docs: |
+  restructuring_report.md
+  requirements.txt
+  _hooks/
+
+hooks:
+  - docs/_hooks/cli_reference.py
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+
+validation:
+  omitted_files: warn
+  links:
+    anchors: warn
