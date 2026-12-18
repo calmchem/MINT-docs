@@ -22,8 +22,8 @@ a shared infrastructure layer, and a thin CLI / YAML layer drives them.
 | **GROW** | `mint.grow` | **G**eometry **R**elaxation and **O**ptimization **W**orkflows | Local geometry and cell optimization |
 | **STEM** | `mint.stem` | **S**earch for **T**ransition states and **E**xploration of **M**inimum-energy paths | NEB, TS refinement, stationary-point verification, relaxed PES scans |
 | **MOSS** | `mint.moss` | **MO**lecular **S**imulation and **S**ampling | Molecular dynamics (ASE, TorchSim, PLUMED, i-PI), query-by-committee |
-| **GOAT** | `mint.goat` | **G**lobal **O**ptimization **A**lgori**T**hm | Conformer search, periodic structure search, docking |
-| **THYME** | `mint.thyme` | **TH**ermod**Y**namic **M**olecular **E**valuation | Harmonic analysis, Γ-point and phonopy phonons, thermochemistry |
+| **GOAT** | `mint.goat` | **G**lobal **O**ptimization **A**lgori**t**hm | Conformer search, periodic structure search, docking |
+| **THYME** | `mint.thyme` | **TH**ermod**Y**namics and vibrational **M**od**E** analysis | Harmonic analysis, Γ-point and phonopy phonons, thermochemistry |
 | **SEED** | `mint.seed` | **S**olvation **E**nergy **E**valuation and **D**erivatives | Implicit solvation as an additive correction (ALPB) |
 
 Package names are lowercase; output and documentation use the uppercase codes.

@@ -40,8 +40,8 @@ command line; they are the Python package names.
 | **GROW**: **G**eometry **R**elaxation and **O**ptimization **W**orkflows | `mint.grow` | local geometry and cell optimisation |
 | **STEM**: **S**earch for **T**ransition states and **E**xploration of **M**inimum-energy paths | `mint.stem` | NEB, TS refinement, verification, relaxed scans |
 | **MOSS**: **MO**lecular **S**imulation and **S**ampling | `mint.moss` | molecular dynamics, i-PI client, query-by-committee |
-| **GOAT**: **G**lobal **O**ptimization **A**lgori**T**hm | `mint.goat` | conformer and structure search, docking |
-| **THYME**: **TH**ermod**Y**namic **M**olecular **E**valuation | `mint.thyme` | frequencies, phonons, thermochemistry |
+| **GOAT**: **G**lobal **O**ptimization **A**lgori**t**hm | `mint.goat` | conformer and structure search, docking |
+| **THYME**: **TH**ermod**Y**namics and vibrational **M**od**E** analysis | `mint.thyme` | frequencies, phonons, thermochemistry |
 | **SEED**: **S**olvation **E**nergy **E**valuation and **D**erivatives | `mint.seed` | implicit solvation |
 
 See [Architecture](architecture.md) for how they fit together.
